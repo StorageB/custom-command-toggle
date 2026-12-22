@@ -1,0 +1,534 @@
+# Catalan translation for custom-command-toggle.
+# Copyright (C) 2026
+# This file is distributed under the same license as the PACKAGE package.
+# Daniel Talens <dtalens@dtalens.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: custom-command-toggle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 14:37-0500\n"
+"PO-Revision-Date: 2026-12-22 17:36+0100\n"
+"Last-Translator: Daniel Talens\n"
+"Language-Team: Catalan\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: about.js:52
+msgid "What's New"
+msgstr "Novetats"
+
+#: about.js:53
+msgid "GitHub Page"
+msgstr "Pàgina a GitHub"
+
+#: about.js:54
+msgid "Extension Page"
+msgstr "Pàgina de l'extensió"
+
+#: about.js:55 prefs.js:53
+msgid "User Guide"
+msgstr "Guia d'usuari"
+
+#: about.js:56
+msgid "Discussions"
+msgstr "Debats"
+
+#: menu.js:12
+msgid "Click + to add a menu item"
+msgstr "Feu clic a + per afegir un element al menú"
+
+#: menu.js:37
+msgid "Add menu item"
+msgstr "Afegeix un element al menú"
+
+#: menu.js:58 menu.js:90
+msgid "New Menu Item"
+msgstr "Element nou del menú"
+
+#: menu.js:62
+msgid "Name:"
+msgstr "Nom:"
+
+#: menu.js:68 prefs.js:169
+msgid "Icon:"
+msgstr "Icona:"
+
+#: menu.js:74
+msgid "Command:"
+msgstr "Ordre:"
+
+#: menu.js:81
+msgid "Remove menu item"
+msgstr "Elimina l'element del menú"
+
+#: prefs.js:54
+msgid "Icon List"
+msgstr "Llista d'icones"
+
+#: prefs.js:57
+msgid "About"
+msgstr "Quant a"
+
+#: prefs.js:67
+msgid "Help and resources"
+msgstr "Ajuda i recursos"
+
+#: prefs.js:125
+msgid "Toggle Button"
+msgstr "Botó d'interruptor"
+
+#: prefs.js:126
+#, javascript-format
+msgid "Button %d"
+msgstr "Botó %d"
+
+#: prefs.js:139
+msgid "Appearance"
+msgstr "Aparença"
+
+#: prefs.js:145 prefs.js:154
+msgid "Hide this toggle"
+msgstr "Amaga aquest interruptor"
+
+#: prefs.js:145 prefs.js:154
+msgid "Show this toggle"
+msgstr "Mostra aquest interruptor"
+
+#: prefs.js:164
+msgid "Button name:"
+msgstr "Nom del botó:"
+
+#: prefs.js:177
+msgid "Commands"
+msgstr "Ordres"
+
+#: prefs.js:182
+msgid "Toggle ON Command:"
+msgstr "Ordre d'activació:"
+
+#: prefs.js:187
+msgid "Toggle OFF Command:"
+msgstr "Ordre de desactivació:"
+
+#: prefs.js:192
+msgid "Check Status Command:"
+msgstr "Ordre de comprovació d'estat:"
+
+#: prefs.js:197
+msgid "Check Status Search Term:"
+msgstr "Terme de cerca d'estat:"
+
+#: prefs.js:205
+msgid "Menu Commands"
+msgstr "Ordres del menú"
+
+#: prefs.js:215
+msgid "Startup Behavior"
+msgstr "Comportament a l'inici"
+
+#: prefs.js:220
+msgid "On"
+msgstr "Activat"
+
+#: prefs.js:220
+msgid "Off"
+msgstr "Desactivat"
+
+#: prefs.js:220
+msgid "Previous state"
+msgstr "Estat anterior"
+
+#: prefs.js:220
+msgid "Command output"
+msgstr "Sortida de l'ordre"
+
+#: prefs.js:222
+msgid "Initial State"
+msgstr "Estat inicial"
+
+#: prefs.js:223
+msgid "State of the toggle button at login/startup"
+msgstr "Estat del botó d'interruptor en iniciar la sessió o el sistema"
+
+#: prefs.js:230 prefs.js:367
+msgid "Command Configuration"
+msgstr "Configuració d'ordres"
+
+#: prefs.js:232
+msgid ""
+"Enter the Check Status Command and Search Term in the Commands section "
+"above. If the specified Search Term appears in the command's output, the "
+"button will be set to ON at startup. Otherwise, the button will be set to "
+"OFF."
+msgstr ""
+"Introduïu l'ordre de comprovació d'estat i el terme de cerca a la secció "
+"Ordres de dalt. Si el terme de cerca especificat apareix a la sortida de "
+"l'ordre, el botó s'establirà com a activat a l'inici. Altrament, es "
+"desactivarà."
+
+#: prefs.js:248
+msgid "Run Command at Startup"
+msgstr "Executa l'ordre a l'inici"
+
+#: prefs.js:249
+msgid "Run associated toggle command at login/startup"
+msgstr "Executa l'ordre d'interruptor associada en iniciar la sessió o el sistema"
+
+#: prefs.js:262 prefs.js:274
+msgid "Startup Delay (seconds)"
+msgstr "Retard a l'inici (segons)"
+
+#: prefs.js:263 prefs.js:275
+msgid "Amount of time to delay command from running after startup"
+msgstr "Temps d'espera abans d'executar l'ordre després de l'inici"
+
+#: prefs.js:290
+msgid "Toggle Behavior"
+msgstr "Comportament de l'interruptor"
+
+#: prefs.js:294
+msgid "Always on"
+msgstr "Sempre activat"
+
+#: prefs.js:294
+msgid "Always off"
+msgstr "Sempre desactivat"
+
+#: prefs.js:294
+msgid "Toggle"
+msgstr "Commuta"
+
+#: prefs.js:297
+msgid "Button Click Action"
+msgstr "Acció en fer clic al botó"
+
+#: prefs.js:298
+msgid "Button behavior when clicked"
+msgstr "Comportament del botó en fer-hi clic"
+
+#: prefs.js:305
+msgid "Check Command Exit Code"
+msgstr "Comprova el codi de sortida de l'ordre"
+
+#: prefs.js:306
+msgid "Only toggle if the command executes successfully (returns exit code 0)"
+msgstr ""
+"Commuta només si l'ordre s'executa correctament (retorna codi de sortida 0)"
+
+#: prefs.js:327
+msgid "Show Indicator Icon"
+msgstr "Mostra la icona indicadora"
+
+#: prefs.js:328
+msgid "Show top bar icon when toggle button is switched on"
+msgstr "Mostra la icona a la barra superior quan l'interruptor estigui activat"
+
+#: prefs.js:334
+msgid "Close Menu After Button Press"
+msgstr "Tanca el menú després de prémer el botó"
+
+#: prefs.js:335
+msgid "Close the system menu immediately after clicking toggle button"
+msgstr "Tanca el menú del sistema tot seguit després de fer clic a l'interruptor"
+
+#: prefs.js:344
+msgid "Command Sync Behavior"
+msgstr "Comportament de sincronització d'ordres"
+
+#: prefs.js:348
+msgid "Keep Toggle State Synced"
+msgstr "Mantén sincronitzat l'estat de l'interruptor"
+
+#: prefs.js:349
+msgid "Keep toggle button state synced with a command's output"
+msgstr "Mantén l'estat del botó sincronitzat amb la sortida d'una ordre"
+
+#: prefs.js:369
+msgid ""
+"Enter the Check Status Command and Search Term in the Commands section "
+"above. If the specified Search Term appears in the command's output, the "
+"button will be set to ON. Otherwise, the button will be set to OFF."
+msgstr ""
+"Introduïu l'ordre de comprovació d'estat i el terme de cerca a la secció "
+"Ordres de dalt. Si el terme de cerca especificat apareix a la sortida de "
+"l'ordre, el botó s'activarà. Altrament, es desactivarà."
+
+#: prefs.js:378
+msgid "Polling Frequency (seconds)"
+msgstr "Freqüència de sondeig (segons)"
+
+#: prefs.js:379
+msgid "How often to check the command output and update button state"
+msgstr "Cada quant es comprova la sortida de l'ordre i s'actualitza l'estat del botó"
+
+#: prefs.js:390
+msgid ""
+"Command sync is disabled. To enable, set the Button Click Action to Toggle."
+msgstr ""
+"La sincronització d'ordres està desactivada. Per activar-la, configureu "
+"l'acció en fer clic al botó com a Commuta."
+
+#: prefs.js:402
+msgid "Keyboard Shortcut"
+msgstr "Drecera de teclat"
+
+#: prefs.js:409
+msgid "Assign Shortcut"
+msgstr "Assigna una drecera"
+
+#: prefs.js:453
+msgid "Configuration"
+msgstr "Configuració"
+
+#: prefs.js:463
+msgid "Settings"
+msgstr "Paràmetres"
+
+#: prefs.js:468
+msgid "Number of Toggle Buttons"
+msgstr "Nombre de botons d'interruptor"
+
+#: prefs.js:469
+msgid "Click Apply to save and reinitialize toggle states"
+msgstr "Feu clic a Aplica per desar i reinicialitzar els estats dels interruptors"
+
+#: prefs.js:480
+msgid "Apply"
+msgstr "Aplica"
+
+#: prefs.js:509
+msgid "Backup and Restore"
+msgstr "Còpia de seguretat i restauració"
+
+#: prefs.js:514
+msgid "Import Configuration"
+msgstr "Importa la configuració"
+
+#: prefs.js:515
+msgid ""
+"Click to import the toggles.ini configuration file from the home directory"
+msgstr ""
+"Feu clic per importar el fitxer de configuració toggles.ini des del "
+"directori personal"
+
+#: prefs.js:528
+msgid "Export Configuration"
+msgstr "Exporta la configuració"
+
+#: prefs.js:529
+msgid ""
+"Click to export the toggles.ini configuration file to the home directory"
+msgstr ""
+"Feu clic per exportar el fitxer de configuració toggles.ini al directori "
+"personal"
+
+#: prefs.js:543
+msgid "Advanced"
+msgstr "Avançat"
+
+#: prefs.js:548
+msgid "Detailed Logging"
+msgstr "Registre detallat"
+
+#: prefs.js:549
+#, javascript-format
+msgid ""
+"To view output, run the following in a terminal then restart extension:\n"
+"%s"
+msgstr ""
+"Per veure'n la sortida, executeu el següent en un terminal i reinicieu "
+"l'extensió:\n"
+"%s"
+
+#: prefs.js:556
+msgid "Copy command to clipboard"
+msgstr "Copia l'ordre al porta-retalls"
+
+#: prefs.js:569
+msgid "Command copied to clipboard"
+msgstr "S'ha copiat l'ordre al porta-retalls"
+
+#: prefs.js:576
+msgid "Reset to Defaults"
+msgstr "Restableix als valors per defecte"
+
+#: prefs.js:577
+msgid "Click to restore all toggles and settings to their default values"
+msgstr ""
+"Feu clic per restaurar tots els interruptors i paràmetres als valors per "
+"defecte"
+
+#: prefs.js:583
+msgid "Confirm Reset"
+msgstr "Confirma el restabliment"
+
+#: prefs.js:584
+msgid ""
+"All toggles and extension settings will be reset to their default values. "
+"This action cannot be undone."
+msgstr ""
+"Es restabliran tots els interruptors i paràmetres de l'extensió als valors "
+"per defecte. Aquesta acció no es pot desfer."
+
+#: prefs.js:589
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#: prefs.js:590
+msgid "Reset"
+msgstr "Restableix"
+
+#: prefs.js:610
+msgid "Resources"
+msgstr "Recursos"
+
+#: prefs.js:614
+msgid ""
+"Find links to the User Guide, Icon List, and other helpful information in "
+"the menu at the top of this window."
+msgstr ""
+"Trobareu enllaços a la Guia d'usuari, a la Llista d'icones i a altra "
+"informació útil al menú de la part superior d'aquesta finestra."
+
+#: backup.js:109
+#, javascript-format
+msgid "Settings exported to: %s"
+msgstr "S'han exportat els paràmetres a: %s"
+
+#: backup.js:111
+msgid "Open"
+msgstr "Obre"
+
+#: backup.js:121
+msgid "Application Not Found"
+msgstr "No s'ha trobat cap aplicació"
+
+#: backup.js:123
+msgid ""
+"No default application found to open .ini files.\n"
+"\n"
+"The toggles.ini file can be opened and modified in any text editor. To open "
+"the file, it may first be required to manually associate the .ini file with "
+"the default text editor by doing the following:\n"
+"\n"
+"1. Open the home directory and locate the toggles.ini file\n"
+"2. Right-click on the file and select \"Open with...\"\n"
+"3. Choose a default text editor, and select the option \"Always use for this "
+"file type\""
+msgstr ""
+"No s'ha trobat cap aplicació per defecte per obrir fitxers .ini.\n"
+"\n"
+"El fitxer toggles.ini es pot obrir i modificar amb qualsevol editor de text. "
+"Per obrir-lo, potser caldrà associar manualment els fitxers .ini amb "
+"l'editor de text per defecte fent el següent:\n"
+"\n"
+"1. Obriu el directori personal i localitzeu el fitxer toggles.ini\n"
+"2. Feu clic dret al fitxer i seleccioneu «Obre amb...»\n"
+"3. Trieu un editor de text per defecte i marqueu l'opció «Usa sempre per a "
+"aquest tipus de fitxer»"
+
+#: backup.js:140 backup.js:147
+msgid "Export Error"
+msgstr "Error d'exportació"
+
+#: backup.js:142 backup.js:168 backup.js:194
+msgid "Details"
+msgstr "Detalls"
+
+#: backup.js:148
+#, javascript-format
+msgid ""
+"Failed to export settings\n"
+"\n"
+"%s"
+msgstr ""
+"No s'han pogut exportar els paràmetres\n"
+"\n"
+"%s"
+
+#: backup.js:150 backup.js:179 backup.js:202
+msgid "OK"
+msgstr "D'acord"
+
+#: backup.js:166
+msgid "File not found"
+msgstr "No s'ha trobat el fitxer"
+
+#: backup.js:173
+msgid "File Not Found"
+msgstr "No s'ha trobat el fitxer"
+
+#: backup.js:175
+#, javascript-format
+msgid ""
+"The %s configuration file was not found in the user's home directory.\n"
+"\n"
+"Verify the following file exists:\n"
+"\n"
+"%s"
+msgstr ""
+"No s'ha trobat el fitxer de configuració %s al directori personal de "
+"l'usuari.\n"
+"\n"
+"Comproveu que existeix el fitxer següent:\n"
+"\n"
+"%s"
+
+#: backup.js:192 backup.js:199
+msgid "Import Error"
+msgstr "Error d'importació"
+
+#: backup.js:200
+#, javascript-format
+msgid ""
+"Failed to import configuration\n"
+"\n"
+"%s"
+msgstr ""
+"No s'ha pogut importar la configuració\n"
+"\n"
+"%s"
+
+#: backup.js:229
+msgid "My Button"
+msgstr "El meu botó"
+
+#: backup.js:278
+#, javascript-format
+msgid "No toggles found in %s."
+msgstr "No s'ha trobat cap interruptor a %s."
+
+#: backup.js:289
+#, javascript-format
+msgid "Successfully imported %d toggle"
+msgid_plural "Successfully imported %d toggles"
+msgstr[0] "S'ha importat %d interruptor correctament"
+msgstr[1] "S'han importat %d interruptors correctament"
+
+#: backup.js:309
+msgid "All settings reset to defaults"
+msgstr "S'han restablert tots els paràmetres als valors per defecte"
+
+#: backup.js:316
+msgid "Failed to reset settings"
+msgstr "No s'han pogut restablir els paràmetres"
+
+#: keybinding.js:51
+msgid "Set a keyboard shortcut for toggle button"
+msgstr "Estableix una drecera de teclat per al botó d'interruptor"
+
+#: keybinding.js:60
+msgid "Not assigned"
+msgstr "Sense assignar"
+
+#: keybinding.js:75
+msgid "Remove shortcut"
+msgstr "Elimina la drecera"
+
+#: keybinding.js:105
+msgid "Press Esc to cancel or Backspace to disable the shortcut"
+msgstr "Premeu Esc per cancel·lar o Retrocés per inhabilitar la drecera"
